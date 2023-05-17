@@ -20,7 +20,7 @@ We zijn begonnen met het nadenken over welke realtime functie bij ons project pa
 <img src="https://github.com/CathelijneVisser/connecting-people-realtime-web-app/assets/112859814/b8c639ad-3948-4d44-a023-c757393606cb" alt="" width="400px">
 
 ## Planning
-
+(nog typen)
 
 # Ontwerpen
 In de ontwerpfase hebben we verschillende stappen doorlopen
@@ -34,10 +34,20 @@ Daarna hebben we verschillende concepten gemaakt met behulp van de morphological
 
 <img src="https://github.com/CathelijneVisser/connecting-people-realtime-web-app/assets/112859814/284f153a-2ee5-4d01-9a5b-2dfea637627e" alt="" width="800px">
 
-## Wireflow
+Uiteindelijk is onze keuze gevallen op concept 1.
 
+## Wireflow
+Tijdens de workshop UI-stack hebben we het gehad over verschillende states van onze chatbot. Een uitgebreide uitleg hiervan vind je op de [wiki pagina](https://github.com/CathelijneVisser/connecting-people-realtime-web-app/wiki/UI-stack) van de opdracht. Uiteindelijk hebben we een wireflow gemaakt:
+
+<img src="https://github.com/CathelijneVisser/connecting-people-realtime-web-app/assets/112859814/a8261cb0-9690-4741-ba9d-9be436b7eab2" alt="" width="400px"><br>
+<img src="https://github.com/CathelijneVisser/connecting-people-realtime-web-app/assets/112859814/7d928c8c-9a30-460c-8eb3-37a68573aadf" alt="" width="400px">
 
 ## Breakdownschets
+Van de 'ideal state' hebben we een breakdownschets gemaakt:
+
+<img src="https://github.com/CathelijneVisser/connecting-people-realtime-web-app/assets/112859814/2a0dfbf9-389e-4025-b8cb-b24836b06e04" alt="" width="400px">
+
+De breakdownschetsen van de andere states staan in de wiki over de deeltaak.
 
 # Bouwen
 
