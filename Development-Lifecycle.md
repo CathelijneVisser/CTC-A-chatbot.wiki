@@ -49,6 +49,15 @@ Van de 'ideal state' hebben we een breakdownschets gemaakt:
 
 De breakdownschetsen van de andere states staan in de wiki over de deeltaak.
 
+## Figma
+Om een beter beeld te krijgen van hoe de chatbot eruit komt te zien, hebben we deze in Figma gemaakt.
+
+<img src="https://github.com/CathelijneVisser/CTC-A-chatbot/assets/112859814/5846c235-7356-4a82-91bb-28fe41bdcf0f" alt="" width="800px">
+
+Ook hebben we de verschillende states gemaakt:
+
+<img src="https://github.com/CathelijneVisser/CTC-A-chatbot/assets/112859814/dd7f08c9-7a09-429d-b673-57eacc5d4a97" alt="">
+
 # Bouwen
 
 
