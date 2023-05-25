@@ -20,7 +20,7 @@ We zijn begonnen met het nadenken over welke realtime functie bij ons project pa
 <img src="https://github.com/CathelijneVisser/connecting-people-realtime-web-app/assets/112859814/b8c639ad-3948-4d44-a023-c757393606cb" alt="" width="400px">
 
 ## Planning
-We hebben het projectboard van sprint 10 weer gekoppeld aan deze repository. Vervolgens hebben we alle stand-ups voor deze sprint er weer in gezet.
+We hebben het [projectboard](https://github.com/users/CathelijneVisser/projects/2/views/1) van sprint 10 weer gekoppeld aan deze repository. Vervolgens hebben we alle stand-ups voor deze sprint er weer in gezet.
 
 Deze sprint werken we aan de volgende user stories:
 * Als vervoerder wil ik een overzicht van smart zones in een stad kunnen bekijken, zodat ik kan zien waar ik kan parkeren om mijn goederen te laden en/of lossen
