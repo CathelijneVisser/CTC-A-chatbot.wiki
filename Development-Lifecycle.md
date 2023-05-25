@@ -4,12 +4,12 @@ We hebben de analyse fase op verschillende vlakken doorlopen.
 ## Samenwerken
 We zijn begonnen met ons teamcanvas van de vorige sprint te bekijken. We hebben een paar aanpassingen gedaan. Hier ons nieuwe teamcanvas:
 
-(Celine screenshot maken)
+![teamcanvas](https://github.com/CathelijneVisser/CTC-A-chatbot/assets/112859814/d0074a8a-f3da-4499-bedc-fa0b53367150)
 
 Vervolgens hebben we onze afspraken van de vorige sprint bekeken. We vonden het goed werken, dus we hebben dezelfde afspraken gehouden:
 * Afmelden bij afwezigheid
 * Per onderdeel committen
-* Aangeven wanneer je pusht
+* Aangeven wanneer je pusht als we tegelijk werken
 * Werken met partials
 * Begin ma, wo, vr to-do bespreken
 * Als je iets nieuws probeert, maak je een branch
@@ -20,7 +20,15 @@ We zijn begonnen met het nadenken over welke realtime functie bij ons project pa
 <img src="https://github.com/CathelijneVisser/connecting-people-realtime-web-app/assets/112859814/b8c639ad-3948-4d44-a023-c757393606cb" alt="" width="400px">
 
 ## Planning
-(nog typen)
+We hebben het projectboard van sprint 10 weer gekoppeld aan deze repository. Vervolgens hebben we alle stand-ups voor deze sprint er weer in gezet.
+
+Deze sprint werken we aan de volgende user stories:
+* Als vervoerder wil ik een overzicht van smart zones in een stad kunnen bekijken, zodat ik kan zien waar ik kan parkeren om mijn goederen te laden en/of lossen
+* Als vervoerder wil ik, onderweg vanuit mijn voertuig, meer informatie over een smart zone kunnen bekijken, zodat ik kan zien of de zone geschikt is om mijn goederen te laden en / of lossen
+* Als vervoerder wil een smart zone kunnen reserveren, zodat ik mijn plek kan bevestigen
+* Als gebruiker wil ik een vraag kunnen stellen, zodat ik hulp kan krijgen (nieuw deze sprint)
+
+We hebben weer nieuwe taken aangemaakt en een deel alvast verdeeld tussen ons. We hebben ook nog labels toegevoegd aan de taken volgens het MOSCOW principe.
 
 # Ontwerpen
 In de ontwerpfase hebben we verschillende stappen doorlopen
@@ -52,11 +60,11 @@ De breakdownschetsen van de andere states staan in de wiki over de deeltaak.
 ## Figma
 Om een beter beeld te krijgen van hoe de chatbot eruit komt te zien, hebben we deze in Figma gemaakt.
 
-<img src="https://github.com/CathelijneVisser/CTC-A-chatbot/assets/112859814/5846c235-7356-4a82-91bb-28fe41bdcf0f" alt="" width="800px">
+<img src="https://github.com/CathelijneVisser/CTC-A-chatbot/assets/112859814/341a62e7-ac06-4976-962b-e973755ef243" alt="" width="800px">
 
 Ook hebben we de verschillende states gemaakt:
 
-<img src="https://github.com/CathelijneVisser/CTC-A-chatbot/assets/112859814/dd7f08c9-7a09-429d-b673-57eacc5d4a97" alt="">
+<img src="https://github.com/CathelijneVisser/CTC-A-chatbot/assets/112859814/d5dd28b5-0f1a-47f6-be72-6cb584c60675" alt="">
 
 # Bouwen
 
