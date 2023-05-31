@@ -72,4 +72,7 @@ Ook hebben we de verschillende states gemaakt:
 # Integreren
 
 
+<img src="https://github.com/CathelijneVisser/CTC-A-chatbot/assets/112855711/19b86c51-74e8-4149-9b2d-6804ceccb37f" alt="">
+
+
 # Testen
