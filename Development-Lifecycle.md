@@ -66,8 +66,18 @@ Ook hebben we de verschillende states gemaakt:
 
 <img src="https://github.com/CathelijneVisser/CTC-A-chatbot/assets/112859814/d5dd28b5-0f1a-47f6-be72-6cb584c60675" alt="">
 
+## Activity diagram
+
+
 # Bouwen
 
+## Chat GPT
+
+## Socket.io
+
+## States
+
+## Chatbot
 
 # Integreren
 
