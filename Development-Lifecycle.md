@@ -81,7 +81,11 @@ Ook hebben we de verschillende states gemaakt:
 
 # Integreren
 
-We hebben onze website live gezet via adaptable. 
+Omdat wij geen chatroom nodig hebben maar een chatbot gaan maken hebben wij geen pull request gemaakt maar in plaats daar van zijn wij op nieuw begonnen met een chatroom maken.  
+
+Wel hebben we 2 keer een merge request gemaakt omdat wij de chatbot niet in de main maar in een branch hebben gemaakt. We hebben eerst een merge request gedaan op github daarna hebben we via github desktop de merge conflicts geprobeerd te openen in visual studio code maar dat lukte niet. Dus toen hebben we via  github de merge conflict geopend en hebben we daar de verkeerde opties verwijdert en zo de merge conflicts opgelost. Daarna hebben we hem gemerged.  
+
+Wij hebben onze website live gezet via Adaptable. We hebben veel problemen gehad met websites live zetten. We hadden zowel Railway als Adaptable geprobeerd maar in beide programma’s lukte het ons niet om het live te krijgen. Uiteindelijk zijn we erachter gekomen dat het probleem een error 503 was en dat dat kwam door dat Adaptable een oudere versie van node gebruikt die geen fetch ondersteunt. We hebben gebruik gemaakt van een library om ervoor te zorgen dat we wel fetch kunnen gebruiken.  
 
 <img src="https://github.com/CathelijneVisser/CTC-A-chatbot/assets/112855711/19b86c51-74e8-4149-9b2d-6804ceccb37f" alt="">
 
