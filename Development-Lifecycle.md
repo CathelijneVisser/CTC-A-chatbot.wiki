@@ -71,9 +71,32 @@ Ook hebben we de verschillende states gemaakt:
 
 # Bouwen
 
-## Chat GPT
-
 ## Socket.io
+
+Wij hebben een chatroom gebouwd waarin de user een bericht verstuurt dat bericht komt te voor schijn op de site en gaat naar de server waar na de server het bericht naar AI stuurt en dan wat de AI antwoordt weer naar de user stuurt. Ik ben begonnen met een formulier maken waar de user een bericht in kan typen. Ik heb toen via npm install socket.io geïnstalleerd. Dan importeer ik server van socket.io. Toen heb ik in de server een history let aangemaakt. Daarna heb ik gezorgd dat als er een connectie gemaakt wordt de history opgehaald wordt en naar de client word verzonden. Dan als er een message binnenkomt zet ik die in de history. En wanneer de AI heeft geantwoord dan stuur ik die met een client emit naar de user die de vraag heeft gestuurd.  
+
+Client side vang ik eerst de submit van het formulier op en zorg ik dat die niet de niet verstuurd. Ik kijk over er iets in de input staat en als dat het geval is kijk ik naar wat dat dan is en dat stuur ik meteen naar de functie die een li creëert met een p erin om het bericht te laten zien. Ik geef de functie de role user mee zodat die class op het li kan komen. Daarna leeg ik de input en stuur ik de input door naar de server.   
+
+``` js
+document.querySelector("form").addEventListener("submit", (event) => {
+  event.preventDefault()
+  const message = input.value
+  if (input.value) {
+    input.value = ""
+    addMessage("user", message)
+    ioServer.emit("message", message, ((error) => {
+      if (error) {
+        return alert(error)
+      }
+    })
+    )
+  }
+})
+```
+
+https://socket.io/get-started/chat  
+
+## Chat GPT
 
 ## States
 
