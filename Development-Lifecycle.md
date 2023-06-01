@@ -116,6 +116,23 @@ https://www.npmjs.com/package/openai
 
 ## States
 
+We hebben UI states gemaakt voor wanneer de chat leeg is en wanneer de connectie verbreekt. Dus we hebben een empty en een error state. De empty state is een li die gestyled is alsof het een bericht van de AI is. De error state staat standaart op display none. Wanneer er iets misgaat met de verbinding wordt die op display inline gezet. Hij is gestyled om over alle berichten heen te gaan. Als de verbinding weer terug is dan krijgt de error state weer een display none.
+
+```js
+ioServer.io.on("error", (error) => {
+  errorState.style.display = "inline"
+})
+
+ioServer.io.on("reconnect_attempt", (attempt) => {
+  errorState.style.display = "inline"
+  console.log("attempting reconnection")
+})
+
+ioServer.io.on("reconnect", (attempt) => {
+  errorState.style.display = "none"
+})
+```
+
 ## Chatbot
 
 # Integreren
