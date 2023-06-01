@@ -98,6 +98,22 @@ https://socket.io/get-started/chat
 
 ## Chat GPT
 
+Wij zijn begonnen de library openai instaleren en importeren. Daarna hebben we een API KEY aangevraagd voor de openai die gebruiken we om de ai te configuren. We roepen de AI aan en geef de AI al bericht de history waar de message van de user in zit. Dan wachten we op de response en die zetten we in de history en die sturen we door naar de client met de role assistant. 
+
+Ik had eerst per ongeluk de dot env config onder de API key die in de dot env staat gezet waardoor ik een error kreeg. 
+
+ ``` js 
+conversationHistory.push({ role: 'user', content: message })  //zet binnenkoment message in history
+      const completion = await openai.createChatCompletion({   //ai aanroepen
+        model: 'gpt-3.5-turbo',
+        messages: conversationHistory,  //history aan ai vragen
+      })
+      const response = completion.data.choices[0].message.content //ai data meegeven aan response
+      conversationHistory.push({ role: 'assistant', content: response })  //ai response naar history
+```
+
+https://www.npmjs.com/package/openai  
+
 ## States
 
 ## Chatbot
