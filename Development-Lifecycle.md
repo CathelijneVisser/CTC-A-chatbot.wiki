@@ -67,15 +67,19 @@ Ook hebben we de verschillende states gemaakt:
 <img src="https://github.com/CathelijneVisser/CTC-A-chatbot/assets/112859814/d5dd28b5-0f1a-47f6-be72-6cb584c60675" alt="">
 
 ## Activity diagram
+We hebben een activity diagram gemaakt om overzichtelijk te maken welke states aan elkaar verbonden zijn en welke code (html, css en client js) daarbij hoort. De empty, error en ideal state konden we makkelijk uit onze code halen. De loading state hadden we nog niet gemaakt, maar het ontwerp was er wel al. We willen deze een beetje hetzelfde maken als de error state.
 
+![SmartSelect_20230531_115117_Notewise](https://github.com/CathelijneVisser/CTC-A-chatbot/assets/112859814/6fed08e0-e3bc-4433-903d-38cdd70c39a1)
 
 # Bouwen
+We hebben beide aan verschillende onderdelen gewerkt. Op deze manier konden we onze kwaliteiten optimaal benutten. Uiteraard hebben we elkaar geholpen indien nodig. 
 
 ## Socket.io
+_Dit stuk heeft Cathelijne gedaan:_
 
-Wij hebben een chatroom gebouwd waarin de user een bericht verstuurt dat bericht komt te voor schijn op de site en gaat naar de server waar na de server het bericht naar AI stuurt en dan wat de AI antwoordt weer naar de user stuurt. We zijn begonnen met een formulier maken waar de user een bericht in kan typen. We hebben toen via npm install socket.io geïnstalleerd. Dan importeer ik server van socket.io. Toen hebben we in de server een history let aangemaakt. Daarna hebben we gezorgd dat als er een connectie gemaakt wordt de history opgehaald wordt en naar de client word verzonden. Dan als er een message binnenkomt zetten we die in de history. En wanneer de AI heeft geantwoord dan sturen we die met een client emit naar de user die de vraag heeft gestuurd.  
+We hebben een chatroom gebouwd waarin de user een bericht verstuurt, dat bericht komt tevoorschijn op de site en gaat naar de server waarna de server het bericht naar de AI stuurt en dan wat de AI antwoordt weer naar de user stuurt. We zijn begonnen met een formulier maken waar de user een bericht in kan typen. We hebben toen via `npm install socket.io` geïnstalleerd. Vervolgens importeer ik server van socket.io. Toen heb ik in de server een history let aangemaakt. Daarna heb ik ervoor gezorgd dat als er een connectie gemaakt wordt, de history opgehaald wordt en naar de client wordt verzonden. Als er een message binnenkomt, wordt die in de history gezet. Wanneer de AI heeft geantwoord, wordt deze met een client emit naar de user die de vraag heeft gestuurd.  
 
-Client side vangen we eerst de submit van het formulier op en zorgen we dat die niet de niet verstuurd. We kijken over er iets in de input staat en als dat het geval is kijken we naar wat dat dan is en dat sturen we meteen naar de functie die een li creëert met een p erin om het bericht te laten zien. We  geven de functie de role user mee zodat die class op het li kan komen. Daarna legen we de input en sturen we de input door naar de server.   
+Client side vangen we eerst de submit van het formulier op en zorgen we dat deze niet verstuurd wordt. We kijken over er iets in de input staat en als dat het geval is kijken we naar wat de inhoud is en dat sturen we meteen naar de functie die een `<li>` creëert met een `<p>` erin om het bericht te laten zien. We geven de functie de role 'user' mee zodat die class op de `<li>` kan komen. Daarna legen we de input en sturen we de input door naar de server.   
 
 ``` js
 document.querySelector("form").addEventListener("submit", (event) => {
@@ -97,8 +101,9 @@ document.querySelector("form").addEventListener("submit", (event) => {
 https://socket.io/get-started/chat  
 
 ## Chat GPT
+_Dit stuk heeft Cathelijne gedaan:_
 
-Wij zijn begonnen de library openai instaleren en importeren. Daarna hebben we een API KEY aangevraagd voor de openai die gebruiken we om de ai te configuren. We roepen de AI aan en geef de AI al bericht de history waar de message van de user in zit. Dan wachten we op de response en die zetten we in de history en die sturen we door naar de client met de role assistant. 
+Ik ben begonnen de library 'openai' instaleren en importeren. Daarna heb ik een API KEY aangevraagd voor de openai die gebruiken we om de AI te configureren. We roepen de AI aan en geven de AI de history mee waar de message van de user in zit. Dan wachten we op de response, die zetten we in de history en die sturen we door naar de client met de role 'cody'. 
 
 Ik had eerst per ongeluk de dot env config onder de API key die in de dot env staat gezet waardoor ik een error kreeg. 
 
@@ -115,16 +120,35 @@ conversationHistory.push({ role: 'user', content: message })  //zet binnenkoment
 https://www.npmjs.com/package/openai  
 
 ## States
+_Dit stuk heeft Celine gedaan:_
+Ik heb vooral de styling gedaan. Voor de error state heb ik als basis dezelfde styling als voor de `<ul>` gebruikt. Hierdoor veranderd de chat niet van vorm en neemt de state de ruimte in van de berichten die er stonden. Verder heb ik een icon in het rood toegevoegd en een zinnetje zodat de gebruiker weet wat er aan de hand is.
 
-We hebben UI states gemaakt voor wanneer de chat leeg is en wanneer de connectie verbreekt. Dus we hebben een empty en een error state. De empty state is een li die gestyled is alsof het een bericht van de AI is. De error state staat standaart op display none. Wanneer er iets misgaat met de verbinding wordt die op display inline gezet. Hij is gestyled om over alle berichten heen te gaan. Als de verbinding weer terug is dan krijgt de error state weer een display none.
+De empty state is niet helemaal leeg. Hier verschijnt namelijk het eerste berichtje wat (zogenaamd) van de AI komt. Dit heb ik gedaan door alvast 1 `<li>` in de `<ul>` toe te voegen. Om het iets soepeler te laten verlopen, heb ik aan dit berichtje een kleine animatie meegegeven zodat deze niet ineens tevoorschijn komt.
+
+``` ejs
+    <ul>
+        <li class="empty cody">Hello, my name is Cody. How can I assist you today?</li>
+    </ul>
+    
+    <div class="offline">
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 24 24">
+            <path fill="red" d="M12 17q.425 0 .713-.288T13 16q0-.425-.288-.713T12 15q-.425 0-.713.288T11 16q0 .425.288.713T12 17Zm-1-4h2V7h-2v6Zm1 9q-2.075 0-3.9-.788t-3.175-2.137q-1.35-1.35-2.137-3.175T2 12q0-2.075.788-3.9t2.137-3.175q1.35-1.35 3.175-2.137T12 2q2.075 0 3.9.788t3.175 2.137q1.35 1.35 2.138 3.175T22 12q0 2.075-.788 3.9t-2.137 3.175q-1.35 1.35-3.175 2.138T12 22Zm0-2q3.35 0 5.675-2.325T20 12q0-3.35-2.325-5.675T12 4Q8.65 4 6.325 6.325T4 12q0 3.35 2.325 5.675T12 20Zm0-8Z"/>
+        </svg>
+        <p>It seems like the connection is lost...</p>
+    </div>
+```
+
+_Dit stuk heeft Cathelijne gedaan:_
+
+We hebben UI states gemaakt voor wanneer de chat leeg is en wanneer de connectie verbreekt.De error state staat standaart op `display: none`. Wanneer er iets misgaat met de verbinding, wordt deze op `display: flex` gezet (zo is deze gestyled). Deze state is gestyled om over alle berichten heen te gaan. Als de verbinding weer terug is dan krijgt de error state weer een `display: none`.
 
 ```js
 ioServer.io.on("error", (error) => {
-  errorState.style.display = "inline"
+  errorState.style.display = "flex"
 })
 
 ioServer.io.on("reconnect_attempt", (attempt) => {
-  errorState.style.display = "inline"
+  errorState.style.display = "flex"
   console.log("attempting reconnection")
 })
 
@@ -134,16 +158,18 @@ ioServer.io.on("reconnect", (attempt) => {
 ```
 
 ## Chatbot
+_Dit stuk heeft Celine gedaan:_
+Over opmaak
 
 # Integreren
+We hebben 2 keer een pull-request gemaakt omdat we de chatbot niet in 'main' maar in een 'branch' hebben gemaakt. We hebben eerst een pull-request gedaan op github, daarna hebben we via github desktop de conflicts geprobeerd te openen in visual studio code, maar dat lukte niet. Dus toen hebben we via  github het merge conflict geopend en hebben we daar de verkeerde opties verwijdert en zo de conflicts opgelost. Daarna hebben we hem gepulled. 
 
-Omdat wij geen chatroom nodig hebben maar een chatbot gaan maken hebben wij geen pull request gemaakt maar in plaats daar van zijn wij op nieuw begonnen met een chatroom maken.  
+<img src="https://github.com/CathelijneVisser/CTC-A-chatbot/assets/112859814/fc0965f3-3a30-4ad4-b92d-0ee93ed50211" alt="" width=75%>
 
-Wel hebben we 2 keer een pull request gemaakt omdat wij de chatbot niet in de main maar in een branch hebben gemaakt. We hebben eerst een pull request gedaan op github daarna hebben we via github desktop de pull conflicts geprobeerd te openen in visual studio code maar dat lukte niet. Dus toen hebben we via  github het merge conflict geopend en hebben we daar de verkeerde opties verwijdert en zo het merge conflicts opgelost. Daarna hebben we hem gepulled.  
+Wij hebben onze website live gezet via Adaptable. We hebben veel problemen gehad met websites live zetten. We hadden zowel Railway als Adaptable geprobeerd maar in beide programma’s lukte het ons niet om het live te krijgen. Uiteindelijk zijn we erachter gekomen dat het probleem een `error 503` was en dat dat kwam door dat Adaptable een oudere versie van node gebruikt die geen `fetch` ondersteunt. We hebben gebruik gemaakt van een library (`npm install node fetch`) om ervoor te zorgen dat we wel fetch kunnen gebruiken.  
 
-Wij hebben onze website live gezet via Adaptable. We hebben veel problemen gehad met websites live zetten. We hadden zowel Railway als Adaptable geprobeerd maar in beide programma’s lukte het ons niet om het live te krijgen. Uiteindelijk zijn we erachter gekomen dat het probleem een error 503 was en dat dat kwam door dat Adaptable een oudere versie van node gebruikt die geen fetch ondersteunt. We hebben gebruik gemaakt van een library om ervoor te zorgen dat we wel fetch kunnen gebruiken.  
-
-<img src="https://github.com/CathelijneVisser/CTC-A-chatbot/assets/112855711/19b86c51-74e8-4149-9b2d-6804ceccb37f" alt="">
-
+<img src="https://github.com/CathelijneVisser/CTC-A-chatbot/assets/112855711/19b86c51-74e8-4149-9b2d-6804ceccb37f" alt="" width=75%>
 
 # Testen
+_Dit stuk heeft Celine gedaan:_
+
